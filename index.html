@@ -317,4 +317,5 @@ $('rst').onclick=()=>{cfg.lay={};sel=null;apply();all();$('zb').style.display=''
 $('ok').onclick=()=>{ed.style.display='none';pan.style.display='flex';setZoom(zoom);apply()};
 const open=document.createElement('button');open.textContent='🎮 Kontrol';open.onclick=()=>{pan.style.display='none';ed.style.display='block';sel=null;$('zb').style.display='';draw()};pan.prepend(open);
 addEventListener('resize',all);all()}
-</script></body></html>
+</script><button id="fsBtn" title="Tam Ekran" style="position:fixed;right:126px;top:calc(env(safe-area-inset-top,0px) + 68px);z-index:21" onpointerdown="event.stopPropagation()" onclick="event.stopPropagation();document.fullscreenElement?document.exitFullscreen():document.documentElement.requestFullscreen()">⛶ Tam Ekran</button></body></html>
+
